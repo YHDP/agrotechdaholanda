@@ -192,8 +192,9 @@ with the files. It does not require attribution on the rendered page.
   and in `assets/mapa/mapa-chuva-*.webp`, and the zones over which we average solar radiation, cloud cover
   and the river low-flow trend from the Brasil 2C rasters. Licence compatible with CC BY 4.0, commercial use
   allowed with credit (IBGE methodological note, 2024 edition; the 2025 LEIA-ME says the 2025 note replaces
-  it). Credit on the page: "Limites municipais: IBGE, Malha Municipal Digital 2025 (CC BY 4.0). Limites
-  aproximados, sem valor oficial." IBGE's conditions are kept: the lines are presented as approximate and not
+  it). Credit on the page, linked to IBGE's malhas page: "Limites municipais: IBGE,
+  Malha Municipal Digital 2025. Os limites são aproximados e não representam a divisão político-administrativa
+  oficial." The page does not name a licence, since IBGE publishes none by name beyond "compatível com CC BY 4.0". IBGE's conditions are kept: the lines are presented as approximate and not
   as the official division, and no conclusion is drawn from the coastline. Downloaded once on 2026-12-01 as
   `BR_Municipios_2025.zip` (sha256 840bbe6f…db083bd) from geoftp.ibge.gov.br, simplified and baked into the
   page; visitors' browsers never call IBGE. Replaces the GADM level-2 layer inside the Brasil 2C tiles,
