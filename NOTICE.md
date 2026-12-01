@@ -169,8 +169,8 @@ with the files. It does not require attribution on the rendered page.
 
 ## Climate data (risco-hidrico-por-municipio.html)
 
-- **Lobelia Earth, Brasil in a +2ºC World** — the municipal climate figures, the choropleth values and
-  the geometry behind `risco-hidrico-por-municipio.html`. Initiative of **Lobelia** and **Instituto Itaúsa**,
+- **Lobelia Earth, Brasil in a +2ºC World** — the municipal climate figures and the choropleth values
+  behind `risco-hidrico-por-municipio.html` and the rain map `assets/mapa/mapa-chuva-*.webp`. Initiative of **Lobelia** and **Instituto Itaúsa**,
   <https://portal.brasil2c.com/>. No formal licence is published; the platform's About page asks for
   attribution in this exact form:
 
@@ -187,6 +187,17 @@ with the files. It does not require attribution on the rendered page.
   MapBiomas Collection 9, ESA CCI Burned Area.
   Geometry is simplified and the values are re-aggregated locally; the source rasters and tiles are not
   redistributed. Priority indices (IPI, ICF) are our own analysis, not Lobelia's.
+
+- **IBGE, Malha Municipal Digital 2025** — the municipal borders drawn on `risco-hidrico-por-municipio.html`
+  and in `assets/mapa/mapa-chuva-*.webp`, and the zones over which we average solar radiation, cloud cover
+  and the river low-flow trend from the Brasil 2C rasters. Licence compatible with CC BY 4.0, commercial use
+  allowed with credit (IBGE methodological note, 2024 edition; the 2025 LEIA-ME says the 2025 note replaces
+  it). Credit on the page: "Limites municipais: IBGE, Malha Municipal Digital 2025 (CC BY 4.0). Limites
+  aproximados, sem valor oficial." IBGE's conditions are kept: the lines are presented as approximate and not
+  as the official division, and no conclusion is drawn from the coastline. Downloaded once on 2026-12-01 as
+  `BR_Municipios_2025.zip` (sha256 840bbe6f…db083bd) from geoftp.ibge.gov.br, simplified and baked into the
+  page; visitors' browsers never call IBGE. Replaces the GADM level-2 layer inside the Brasil 2C tiles,
+  used until 2026-12-01: GADM does not allow commercial use without permission.
 
 ## Map data (Instagram reels)
 
