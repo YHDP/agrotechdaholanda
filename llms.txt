@@ -54,7 +54,7 @@ Página: https://agrotechdaholanda.com.br/camara-fria-solar/
 
 Especificações (fonte: ficha técnica da Dutch Flow Technology, 23/09/2026, com respostas do
 fabricante de 24/09/2026 e de 05/10/2026):
-- Faixa de temperatura, as duas versões: de −5 °C a +18 °C. Com o controle de umidade opcional, o
+- Faixa de temperatura, as duas versões: de −5 °C a +10 °C. Com o controle de umidade opcional, o
   contêiner também atende a faixa de 12 a 18 °C do chocolate e da amêndoa de cacau. Mantém −5 °C
   com 8 a 10 h de operação por dia. Isolamento em painel de poliuretano de 100 mm. Degelo por gás quente. Compressor de
   220 V, 50 ou 60 Hz (60 Hz opcional; é a versão para a rede elétrica e os geradores do Brasil),
