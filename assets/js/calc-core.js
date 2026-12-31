@@ -4,9 +4,11 @@
    arithmetic cannot drift apart. Keep K strict JSON between the two markers.
 
    Provenance (Proton 6-projects/dutch-flow-tech-brazil):
-   - DIESEL 7.33 and GASOLINA 6.55 R$/L: national average resale price of óleo diesel S10 and gasolina
-     comum in ANP's weekly survey, week of 20 to 26 September 2026 (resumo_semanal_lpc_2026-09-20_
-     2026-09-26.xlsx, sheet BRASIL; 3,147 and 4,480 stations). Was 6.97 (week of 5 to 11 July 2026).
+   - DIESEL 6.98 R$/L: national average resale price of óleo diesel S10 in ANP's weekly survey, week of
+     20 to 26 December 2026 (resumo_semanal_lpc_2026-12-20_2026-12-26.xlsx, sheet BRASIL; 2,876
+     stations), read 31/12/2026. Was 7.33 (week of 20 to 26 September 2026).
+   - GASOLINA 6.55 R$/L: gasolina comum, same survey, week of 20 to 26 September 2026
+     (resumo_semanal_lpc_2026-09-20_2026-09-26.xlsx, sheet BRASIL; 4,480 stations). Its own week key.
    - CUSTO_USD_POR_HA: landed estimate per hectare, surface water 2,000 and well 2,450 (estimativa do
      fabricante, 24-09-2026). Excludes well, reservoir and installation.
    - FX: R$ 5.68 per US$, Banco Central PTAX selling rate of 30/12/2026 (5.6768), read 31/12/2026.
@@ -72,9 +74,10 @@
     "FX": 5.68,
     "FX_LIDO": "2026-12-30",
     "LIFE_YEARS": 15,
-    "DIESEL": 7.33,
-    "DIESEL_SEMANA": ["2026-09-20", "2026-09-26"],
+    "DIESEL": 6.98,
+    "DIESEL_SEMANA": ["2026-12-20", "2026-12-26"],
     "GASOLINA": 6.55,
+    "GASOLINA_SEMANA": ["2026-09-20", "2026-09-26"],
     "CEC_GASOLINA": 0.50,
     "CO2_PER_L_GASOLINA": 1.56,
     "ETA": 0.60,
