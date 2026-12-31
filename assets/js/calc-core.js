@@ -9,7 +9,8 @@
      2026-09-26.xlsx, sheet BRASIL; 3,147 and 4,480 stations). Was 6.97 (week of 5 to 11 July 2026).
    - CUSTO_USD_POR_HA: landed estimate per hectare, surface water 2,000 and well 2,450 (estimativa do
      fabricante, 24-09-2026). Excludes well, reservoir and installation.
-   - FX: R$ 5.10 per US$, mid-July 2026 (TradingEconomics).
+   - FX: R$ 5.68 per US$, Banco Central PTAX selling rate of 30/12/2026 (5.6768), read 31/12/2026.
+     Was 5.10 (mid-July 2026). Refresh with the monthly price update.
    - COEF: rho*g/3.6e6 = 1000*9.81/3,600,000 kWh per m3 per m of head.
    - ETA 0.60, pump set (pump x drive): FAO Irrigation Manual Module 5, Irrigation Pumping Plant
      (Savva & Frenken, 2001), pp. 31-33: best pump 0.69, V-belt or gear drive loses at most 5%, so
@@ -39,8 +40,9 @@
      rainfed terra firme (Embrapa, Cultivo do acaizeiro em terra firme, 2025, ch. 10); taken at the low
      end, 10 t/ha against 10 / 1.5 = 6.7 t/ha.
    - PRECO_KG the farmer's price, default the visitor can change. cacau 17.00 R$/kg dried beans: Para
-     convencional, Noticias Agricolas "Mercado do Cacau", 02/10/2026 (Sep-Oct 2026 range 15-19 after the
-     2026 collapse; IBGE PAM 2025 annual average was 40.09). Refresh monthly. acai 4.44 R$/kg fruit:
+     convencional, Noticias Agricolas "Mercado do Cacau", 30/12/2026, read 31/12/2026 (same as on
+     02/10/2026; IBGE PAM 2025 annual average was 40.09). Refresh monthly. cafe 28.43 R$/kg: CEPEA/ESALQ
+     arabica, 30/12/2026, R$ 1,705.66 per 60 kg bag (was 26.20 on 02/10/2026). acai 4.44 R$/kg fruit:
      IBGE PAM 2025 implied price for Para, 8,334,100 thousand R$ / 1,875,043 t (SIDRA 1613, c82/45981,
      published 17/09/2026); an annual average across safra and entressafra.
    - CEC_GASOLINA 0.50 L per kWh of engine output: FAO, Water lifting devices, 4.4 Internal combustion
@@ -67,7 +69,8 @@
   var K = /*K*/{
     "COEF": 0.002725,
     "CO2_PER_L": 2.24,
-    "FX": 5.10,
+    "FX": 5.68,
+    "FX_LIDO": "2026-12-30",
     "LIFE_YEARS": 15,
     "DIESEL": 7.33,
     "DIESEL_SEMANA": ["2026-09-20", "2026-09-26"],
@@ -109,8 +112,8 @@
       "cafe_manejo": "Embrapa Cerrados: +13 bags/ha with irrigation management; we count about 10%."
     },
     "PRECO_KG": { "cacau": 17.00, "acai": 4.44, "soja": 1.91, "milho": 0.86, "feijao": 3.36, "arroz": 1.55,
-                  "cafe": 26.20, "cana": 0.142, "manga": 1.93, "uva": 4.09, "melao": 1.90, "banana": 2.25 },
-    "PRECO_LIDO": { "cacau": "2026-10-02", "acai": "2026-09-17", "cafe": "2026-10-02", "outras": "2026-09-17" },
+                  "cafe": 28.43, "cana": 0.142, "manga": 1.93, "uva": 4.09, "melao": 1.90, "banana": 2.25 },
+    "PRECO_LIDO": { "cacau": "2026-12-30", "acai": "2026-09-17", "cafe": "2026-12-30", "outras": "2026-09-17" },
     "TARIFA": 0.82,
     "TARIFA_LIDA": "2026-09-30",
     "IMPOSTO": { "isento": 1.05, "reduzido": 1.11, "cheio": 1.30 },
